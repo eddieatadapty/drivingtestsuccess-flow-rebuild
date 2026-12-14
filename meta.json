@@ -1,0 +1,79 @@
+{
+ "scope": "flow",
+ "flows": [
+  {
+   "channel": "App Store page",
+   "headline": "Pass first time, or get your £23 test fee back.",
+   "paywall_opens_on": "12 months, £12.00",
+   "note": "asks when the Theory Test is; theory first, then Learn to Drive Hubb on a timeline"
+  },
+  {
+   "channel": "App Store page",
+   "headline": "Your revision, made easy.",
+   "paywall_opens_on": "12 months, £12.00",
+   "note": "asks how they like to revise and builds the Learner Plan from it"
+  },
+  {
+   "channel": "App Store page",
+   "headline": "From L-plate to licence.",
+   "paywall_opens_on": "3 months, £5.99",
+   "note": "one Learn to Drive Hubb video free before any price"
+  }
+ ],
+ "today": {
+  "text": "every learner opens on the same home menu, with Learn to Drive Hubb as its last row",
+  "source": "audit_frames"
+ },
+ "prices": {
+  "yearly": "£12.00",
+  "monthly": "£3.99",
+  "3 months": "£5.99",
+  "6 months": "£9.99",
+  "app": "£5.99",
+  "trial": "3 days",
+  "source": "UK App Store listing and in-app purchase list; drivingtestsuccess.com"
+ },
+ "asks": [
+  "When is your Theory Test?",
+  "How do you like to revise?",
+  "Where are you on your journey?"
+ ],
+ "paywall": {
+  "headline": "Theory first. Then your practical.",
+  "uses_answers": true
+ },
+ "rebuild": "one question at first open picks the first screens, the first win and the Learn to Drive Hubb paywall, and the home screen puts the next step first",
+ "ads": "none found promoting the app",
+ "ideas": [
+  {
+   "n": 1,
+   "title": "Ask where they are, and shape the first screens around it",
+   "screen": "One question",
+   "outcome": "CR +10–20%"
+  },
+  {
+   "n": 2,
+   "title": "A first win in the first minute",
+   "screen": "First win",
+   "outcome": "CR +5–15%"
+  },
+  {
+   "n": 3,
+   "title": "Offer Learn to Drive Hubb when the practical is next",
+   "screen": "In the app",
+   "outcome": "CR +8–15%"
+  },
+  {
+   "n": 4,
+   "title": "Make the 12-month plan the easy pick",
+   "screen": "Paywall",
+   "outcome": "ARPU +10–15%"
+  },
+  {
+   "n": 5,
+   "title": "Show the 3 free days as a timeline, with proof by the button",
+   "screen": "Paywall",
+   "outcome": "CR +5–10%"
+  }
+ ]
+}
